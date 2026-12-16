@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "saved_at": "2026-12-16T09:03:53.417944+00:00",
+  "users": [
+    {
+      "user_id": "usr_demo_restaurant",
+      "name": "Demo Kitchen Owner",
+      "email": "restaurant@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$2c5YlrricFNpjnWh$f0aa0bd685d099146aca8ce04fec96789aeefb41428bd16f495321ad66e809e1b47deb1785f6c4caae94947d2f5440d9e50cee70011c54fa4523607b7d5ab655",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:04.703802+00:00"
+    },
+    {
+      "user_id": "usr_demo_delivery",
+      "name": "Demo Delivery Partner",
+      "email": "delivery@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$bdxd4dwBuIntksVT$5348ead729be1eb7530d3cbf93bca7f269d648b48de1896e0c7912235cb88782534bd2f8e5cba6a6f61405bd1384a6a47f1d2861ab0723824b3f5437bea9864f",
+      "role": "delivery",
+      "created_at": "2026-12-16T06:47:04.792800+00:00"
+    },
+    {
+      "user_id": "usr_demo_customer",
+      "name": "Demo Customer",
+      "email": "customer@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$bldkIXQu5Lwdjdsv$780ce63f239ba11722a27634511d5c09906a6f2474b2e8538c842e296a1749e335d25fd104bcda6d5004badc9985bbbfca222cad6498a2e7f32861fa282a1b45",
+      "role": "customer",
+      "created_at": "2026-12-16T06:47:04.884038+00:00"
+    },
+    {
+      "user_id": "usr_owner_hyderabadi_biryani",
+      "name": "Aarav Reddy",
+      "email": "hyderabadi@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$vYB7RtzyCMEmfJGu$0f2113f71d63566c6f1475ee60cc9f6ef63070cdea38cf92d9b6951050da0303d3cb3cda2076755ffa4e953b607b60bbbb35fc42a6ce0a7bb1ab2fba94e42ad7",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:04.969589+00:00"
+    },
+    {
+      "user_id": "usr_owner_coastal_spice",
+      "name": "Meera Nair",
+      "email": "coastal@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$CI257b5deCLxJezs$faf8ee93f3207a710ccac7cc0d3e7d0d9ad7390b69cf039983634f26f3cebaf9f0e8b91a3ca90ed4092f27200d5bb5fc23d68992ff1f78580cf34cd7e12e0b81",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:05.057813+00:00"
+    },
+    {
+      "user_id": "usr_owner_artisan_pizza",
+      "name": "Luca Fernandes",
+      "email": "pizza@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$Z0Mx5DHpx10QqxFa$d3e80c26b64fa6f868392b7cfe0a4eb2010d51d45d1b204f73cbf56bd47bb8cd8045905ada043d1ffc8e8a70531b573dba37254a32e8f8e4e339a8b56dd56596",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:05.142862+00:00"
+    },
+    {
+      "user_id": "usr_owner_green_bowl",
+      "name": "Nisha Kapoor",
+      "email": "greenbowl@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$hxLK83UUhZsImvKA$983b88537f01ce6c0e444c281b8140f65cb1ce50025cab52f5b60bf3c9483278bd2a4251b965844974545279503cfd91b7f3a431737e59ca62c2082b7a935d31",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:05.221527+00:00"
+    },
+    {
+      "user_id": "usr_owner_midnight_burger",
+      "name": "Kabir Singh",
+      "email": "midnightburger@foodflow.local",
+      "password_hash": "scrypt:32768:8:1$f9XExlZ0hUTnu1R4$019cdd12c4af233b6ad805c668cbc96bcaed2389fdd490aedeaca855f849c02aeadcc6f6bf220db0a2024282cbd0662aaa43785aac6145598356ee7d4cd22cef",
+      "role": "restaurant",
+      "created_at": "2026-12-16T06:47:05.299688+00:00"
+    },
+    {
+      "user_id": "usr_53ccb9008871",
+      "name": "lakshman teja",
+      "email": "lakshmantejakanuga@gmali.com",
+      "password_hash": "scrypt:32768:8:1$xN72uAccEqYwNxKV$22cc6bea1b0b2e0220ba89dc32bc6a095fb03625800a47e5cdfbdf0abe69f6177f622f772c1c89536513f1bb34e56134fce59e1180b1070fb6ce3e021ca41563",
+      "role": "customer",
+      "phone": "",
+      "created_at": "2026-12-16T08:54:28.326421+00:00"
+    },
+    {
+      "user_id": "usr_40507769dbfb",
+      "name": "lakshman teja",
+      "email": "lakshmantejakanuga@gmail.com",
+      "password_hash": "scrypt:32768:8:1$990kSxqb28YQbrkq$3b076fc73ef875c9c56bbd8c4724f5bcdbef4dc518a20aead608cfa7dfc4c5df4b7ac1934d8d58ed8cd7fb911704ed467289fbbadb6673890cd28d84d83057ab",
+      "role": "restaurant",
+      "phone": "",
+      "created_at": "2026-12-16T09:00:37.485823+00:00"
+    },
+    {
+      "user_id": "usr_e16f413e7faa",
+      "name": "Ram charan",
+      "email": "ramcharankanuga2008@gmail.com",
+      "password_hash": "scrypt:32768:8:1$FFJSblHfk8MSkmSv$f1dbd51779ba16b4856e3e618737ee8c56e766ad53bc24660203c3f3e298986e24b10446c3ea76f67661f1a68d2a221f3d1fb20f37d21faabf801d13c1825da6",
+      "role": "delivery",
+      "phone": "",
+      "created_at": "2026-12-16T09:03:53.417854+00:00"
+    }
+  ],
+  "restaurants": [
+    {
+      "restaurant_id": "rest_demo_kitchen",
+      "owner_id": "usr_demo_restaurant",
+      "name": "Demo Kitchen",
+      "description": "A seeded restaurant for local API exploration.",
+      "cuisine": "Contemporary Indian",
+      "address": "FoodFlow Local Market",
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:04.884088+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_demo_bowl",
+          "restaurant_id": "rest_demo_kitchen",
+          "name": "Tandoori Grain Bowl",
+          "description": "Smoky paneer, grains, greens and mint yogurt.",
+          "price": 249.0,
+          "is_available": true,
+          "created_at": "2026-12-16T06:47:04.884100+00:00"
+        }
+      ]
+    },
+    {
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "owner_id": "usr_owner_hyderabadi_biryani",
+      "name": "Hyderabadi Biryani House",
+      "description": "Slow-cooked dum biryani, fragrant rice and family recipes from the heart of Hyderabad.",
+      "cuisine": "Hyderabadi",
+      "address": "Charminar Food Street",
+      "rating": 4.8,
+      "prep_time_minutes": 35,
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:04.969640+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_hyderabadi_biryani_1",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Chicken Dum Biryani",
+          "category": "Mains",
+          "description": "Basmati rice, tender chicken, saffron and house biryani masala.",
+          "price": 289.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969661+00:00"
+        },
+        {
+          "menu_item_id": "item_hyderabadi_biryani_2",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Mutton Dum Biryani",
+          "category": "Mains",
+          "description": "Tender mutton layered with fragrant rice and caramelized onions.",
+          "price": 369.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969669+00:00"
+        },
+        {
+          "menu_item_id": "item_hyderabadi_biryani_3",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Paneer Biryani",
+          "category": "Mains",
+          "description": "Cottage cheese, vegetables and saffron rice cooked in dum style.",
+          "price": 249.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969673+00:00"
+        },
+        {
+          "menu_item_id": "item_hyderabadi_biryani_4",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Mirchi Ka Salan",
+          "category": "Sides",
+          "description": "Roasted green chillies in a creamy peanut and sesame gravy.",
+          "price": 99.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969677+00:00"
+        },
+        {
+          "menu_item_id": "item_hyderabadi_biryani_5",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Chicken 65",
+          "category": "Starters",
+          "description": "Crisp, spicy fried chicken tossed with curry leaves and lemon.",
+          "price": 189.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969680+00:00"
+        },
+        {
+          "menu_item_id": "item_hyderabadi_biryani_6",
+          "restaurant_id": "rest_hyderabadi_biryani",
+          "name": "Rose Lassi",
+          "category": "Beverages",
+          "description": "Chilled yogurt drink with rose, cardamom and a light cream finish.",
+          "price": 89.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:04.969691+00:00"
+        }
+      ]
+    },
+    {
+      "restaurant_id": "rest_coastal_spice",
+      "owner_id": "usr_owner_coastal_spice",
+      "name": "Coastal Spice Kitchen",
+      "description": "Bright coastal curries, crisp seafood and coconut-rich comfort food from the southern coast.",
+      "cuisine": "Coastal South Indian",
+      "address": "Marina Promenade",
+      "rating": 4.7,
+      "prep_time_minutes": 28,
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:05.057921+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_coastal_spice_1",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Malabar Fish Curry",
+          "category": "Mains",
+          "description": "Seared fish simmered in kokum, coconut milk and coastal spices.",
+          "price": 279.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057950+00:00"
+        },
+        {
+          "menu_item_id": "item_coastal_spice_2",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Prawn Ghee Roast",
+          "category": "Mains",
+          "description": "Juicy prawns roasted with ghee, Byadagi chilli and curry leaves.",
+          "price": 329.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057958+00:00"
+        },
+        {
+          "menu_item_id": "item_coastal_spice_3",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Kerala Parotta",
+          "category": "Sides",
+          "description": "Flaky, layered flatbread made fresh for dipping into curry.",
+          "price": 69.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057963+00:00"
+        },
+        {
+          "menu_item_id": "item_coastal_spice_4",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Chicken Sukka",
+          "category": "Starters",
+          "description": "Dry-roasted chicken with grated coconut, pepper and toasted spices.",
+          "price": 219.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057968+00:00"
+        },
+        {
+          "menu_item_id": "item_coastal_spice_5",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Coconut Lemon Rice",
+          "category": "Mains",
+          "description": "Fragrant rice with coconut, lemon, peanuts and tempered mustard.",
+          "price": 159.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057972+00:00"
+        },
+        {
+          "menu_item_id": "item_coastal_spice_6",
+          "restaurant_id": "rest_coastal_spice",
+          "name": "Tender Coconut Cooler",
+          "category": "Beverages",
+          "description": "Chilled tender coconut water with lime and mint.",
+          "price": 109.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.057977+00:00"
+        }
+      ]
+    },
+    {
+      "restaurant_id": "rest_artisan_pizza",
+      "owner_id": "usr_owner_artisan_pizza",
+      "name": "Artisan Pizza & Woodfire",
+      "description": "Hand-stretched sourdough pizzas baked in a wood-fired oven with seasonal toppings.",
+      "cuisine": "Italian",
+      "address": "Cedar Avenue",
+      "rating": 4.9,
+      "prep_time_minutes": 22,
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:05.142936+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_artisan_pizza_1",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Margherita Sourdough",
+          "category": "Mains",
+          "description": "San Marzano tomato, fresh mozzarella, basil and olive oil.",
+          "price": 329.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142951+00:00"
+        },
+        {
+          "menu_item_id": "item_artisan_pizza_2",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Smoky Tandoori Paneer Pizza",
+          "category": "Mains",
+          "description": "Wood-fired crust topped with paneer, peppers, onion and mint yogurt.",
+          "price": 399.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142957+00:00"
+        },
+        {
+          "menu_item_id": "item_artisan_pizza_3",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Truffle Mushroom Pizza",
+          "category": "Mains",
+          "description": "Roasted mushrooms, mozzarella, parmesan and fragrant truffle oil.",
+          "price": 449.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142961+00:00"
+        },
+        {
+          "menu_item_id": "item_artisan_pizza_4",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Garlic Parmesan Knots",
+          "category": "Starters",
+          "description": "Baked pizza dough knots brushed with garlic butter and parmesan.",
+          "price": 149.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142965+00:00"
+        },
+        {
+          "menu_item_id": "item_artisan_pizza_5",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Rosemary Potato Wedges",
+          "category": "Sides",
+          "description": "Crisp potato wedges with rosemary, sea salt and herb aioli.",
+          "price": 139.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142969+00:00"
+        },
+        {
+          "menu_item_id": "item_artisan_pizza_6",
+          "restaurant_id": "rest_artisan_pizza",
+          "name": "Tiramisu Cup",
+          "category": "Desserts",
+          "description": "Espresso-soaked sponge, mascarpone cream and cocoa.",
+          "price": 179.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.142973+00:00"
+        }
+      ]
+    },
+    {
+      "restaurant_id": "rest_green_bowl",
+      "owner_id": "usr_owner_green_bowl",
+      "name": "Green Bowl & Salads",
+      "description": "Fresh, colorful bowls built with whole grains, crisp produce and house-made dressings.",
+      "cuisine": "Healthy Bowls",
+      "address": "Wellness District",
+      "rating": 4.6,
+      "prep_time_minutes": 16,
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:05.221606+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_green_bowl_1",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Avocado Quinoa Bowl",
+          "category": "Mains",
+          "description": "Quinoa, avocado, roasted corn, greens and lemon tahini dressing.",
+          "price": 279.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221625+00:00"
+        },
+        {
+          "menu_item_id": "item_green_bowl_2",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Thai Peanut Noodle Bowl",
+          "category": "Mains",
+          "description": "Rice noodles, crunchy vegetables, tofu and creamy peanut sauce.",
+          "price": 259.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221645+00:00"
+        },
+        {
+          "menu_item_id": "item_green_bowl_3",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Mediterranean Chickpea Salad",
+          "category": "Starters",
+          "description": "Chickpeas, cucumber, tomato, olives, feta and oregano vinaigrette.",
+          "price": 229.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221651+00:00"
+        },
+        {
+          "menu_item_id": "item_green_bowl_4",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Crispy Sweet Potato Bites",
+          "category": "Sides",
+          "description": "Roasted sweet potato cubes with paprika and coriander lime dip.",
+          "price": 139.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221660+00:00"
+        },
+        {
+          "menu_item_id": "item_green_bowl_5",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Seasonal Fruit Parfait",
+          "category": "Desserts",
+          "description": "Fresh fruit, vanilla yogurt, granola and honey.",
+          "price": 159.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221664+00:00"
+        },
+        {
+          "menu_item_id": "item_green_bowl_6",
+          "restaurant_id": "rest_green_bowl",
+          "name": "Ginger Lime Kombucha",
+          "category": "Beverages",
+          "description": "Lightly sparkling fermented tea with ginger and fresh lime.",
+          "price": 119.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.221668+00:00"
+        }
+      ]
+    },
+    {
+      "restaurant_id": "rest_midnight_burger",
+      "owner_id": "usr_owner_midnight_burger",
+      "name": "Midnight Burger Co.",
+      "description": "Late-night smash burgers, loaded fries and thick shakes for cravings after dark.",
+      "cuisine": "American",
+      "address": "Night Market Lane",
+      "rating": 4.5,
+      "prep_time_minutes": 20,
+      "is_open": true,
+      "created_at": "2026-12-16T06:47:05.299779+00:00",
+      "menu": [
+        {
+          "menu_item_id": "item_midnight_burger_1",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Classic Smash Burger",
+          "category": "Mains",
+          "description": "Double smashed patties, cheddar, pickles, onion and house sauce.",
+          "price": 249.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299797+00:00"
+        },
+        {
+          "menu_item_id": "item_midnight_burger_2",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Spicy Crispy Chicken Burger",
+          "category": "Mains",
+          "description": "Crunchy chicken, jalapeno slaw and chipotle mayo in a toasted bun.",
+          "price": 269.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299806+00:00"
+        },
+        {
+          "menu_item_id": "item_midnight_burger_3",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Mushroom Swiss Burger",
+          "category": "Mains",
+          "description": "Grilled mushrooms, Swiss cheese, caramelized onion and pepper sauce.",
+          "price": 289.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299810+00:00"
+        },
+        {
+          "menu_item_id": "item_midnight_burger_4",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Loaded Peri Peri Fries",
+          "category": "Sides",
+          "description": "Crisp fries with peri peri seasoning, cheese sauce and spring onion.",
+          "price": 169.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299816+00:00"
+        },
+        {
+          "menu_item_id": "item_midnight_burger_5",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Mozzarella Jalapeno Poppers",
+          "category": "Starters",
+          "description": "Golden crumbed peppers filled with mozzarella and herbs.",
+          "price": 159.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299821+00:00"
+        },
+        {
+          "menu_item_id": "item_midnight_burger_6",
+          "restaurant_id": "rest_midnight_burger",
+          "name": "Chocolate Malt Thick Shake",
+          "category": "Beverages",
+          "description": "Cold chocolate malt shake topped with whipped cream and cookie crumble.",
+          "price": 189.0,
+          "is_available": true,
+          "available": true,
+          "created_at": "2026-12-16T06:47:05.299825+00:00"
+        }
+      ]
+    }
+  ],
+  "menu_items": [
+    {
+      "menu_item_id": "item_demo_bowl",
+      "restaurant_id": "rest_demo_kitchen",
+      "name": "Tandoori Grain Bowl",
+      "description": "Smoky paneer, grains, greens and mint yogurt.",
+      "price": 249.0,
+      "is_available": true,
+      "created_at": "2026-12-16T06:47:04.884100+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_1",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Chicken Dum Biryani",
+      "category": "Mains",
+      "description": "Basmati rice, tender chicken, saffron and house biryani masala.",
+      "price": 289.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969661+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_2",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Mutton Dum Biryani",
+      "category": "Mains",
+      "description": "Tender mutton layered with fragrant rice and caramelized onions.",
+      "price": 369.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969669+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_3",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Paneer Biryani",
+      "category": "Mains",
+      "description": "Cottage cheese, vegetables and saffron rice cooked in dum style.",
+      "price": 249.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969673+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_4",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Mirchi Ka Salan",
+      "category": "Sides",
+      "description": "Roasted green chillies in a creamy peanut and sesame gravy.",
+      "price": 99.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969677+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_5",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Chicken 65",
+      "category": "Starters",
+      "description": "Crisp, spicy fried chicken tossed with curry leaves and lemon.",
+      "price": 189.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969680+00:00"
+    },
+    {
+      "menu_item_id": "item_hyderabadi_biryani_6",
+      "restaurant_id": "rest_hyderabadi_biryani",
+      "name": "Rose Lassi",
+      "category": "Beverages",
+      "description": "Chilled yogurt drink with rose, cardamom and a light cream finish.",
+      "price": 89.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:04.969691+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_1",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Malabar Fish Curry",
+      "category": "Mains",
+      "description": "Seared fish simmered in kokum, coconut milk and coastal spices.",
+      "price": 279.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057950+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_2",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Prawn Ghee Roast",
+      "category": "Mains",
+      "description": "Juicy prawns roasted with ghee, Byadagi chilli and curry leaves.",
+      "price": 329.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057958+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_3",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Kerala Parotta",
+      "category": "Sides",
+      "description": "Flaky, layered flatbread made fresh for dipping into curry.",
+      "price": 69.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057963+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_4",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Chicken Sukka",
+      "category": "Starters",
+      "description": "Dry-roasted chicken with grated coconut, pepper and toasted spices.",
+      "price": 219.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057968+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_5",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Coconut Lemon Rice",
+      "category": "Mains",
+      "description": "Fragrant rice with coconut, lemon, peanuts and tempered mustard.",
+      "price": 159.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057972+00:00"
+    },
+    {
+      "menu_item_id": "item_coastal_spice_6",
+      "restaurant_id": "rest_coastal_spice",
+      "name": "Tender Coconut Cooler",
+      "category": "Beverages",
+      "description": "Chilled tender coconut water with lime and mint.",
+      "price": 109.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.057977+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_1",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Margherita Sourdough",
+      "category": "Mains",
+      "description": "San Marzano tomato, fresh mozzarella, basil and olive oil.",
+      "price": 329.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142951+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_2",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Smoky Tandoori Paneer Pizza",
+      "category": "Mains",
+      "description": "Wood-fired crust topped with paneer, peppers, onion and mint yogurt.",
+      "price": 399.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142957+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_3",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Truffle Mushroom Pizza",
+      "category": "Mains",
+      "description": "Roasted mushrooms, mozzarella, parmesan and fragrant truffle oil.",
+      "price": 449.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142961+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_4",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Garlic Parmesan Knots",
+      "category": "Starters",
+      "description": "Baked pizza dough knots brushed with garlic butter and parmesan.",
+      "price": 149.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142965+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_5",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Rosemary Potato Wedges",
+      "category": "Sides",
+      "description": "Crisp potato wedges with rosemary, sea salt and herb aioli.",
+      "price": 139.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142969+00:00"
+    },
+    {
+      "menu_item_id": "item_artisan_pizza_6",
+      "restaurant_id": "rest_artisan_pizza",
+      "name": "Tiramisu Cup",
+      "category": "Desserts",
+      "description": "Espresso-soaked sponge, mascarpone cream and cocoa.",
+      "price": 179.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.142973+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_1",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Avocado Quinoa Bowl",
+      "category": "Mains",
+      "description": "Quinoa, avocado, roasted corn, greens and lemon tahini dressing.",
+      "price": 279.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221625+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_2",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Thai Peanut Noodle Bowl",
+      "category": "Mains",
+      "description": "Rice noodles, crunchy vegetables, tofu and creamy peanut sauce.",
+      "price": 259.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221645+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_3",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Mediterranean Chickpea Salad",
+      "category": "Starters",
+      "description": "Chickpeas, cucumber, tomato, olives, feta and oregano vinaigrette.",
+      "price": 229.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221651+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_4",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Crispy Sweet Potato Bites",
+      "category": "Sides",
+      "description": "Roasted sweet potato cubes with paprika and coriander lime dip.",
+      "price": 139.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221660+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_5",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Seasonal Fruit Parfait",
+      "category": "Desserts",
+      "description": "Fresh fruit, vanilla yogurt, granola and honey.",
+      "price": 159.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221664+00:00"
+    },
+    {
+      "menu_item_id": "item_green_bowl_6",
+      "restaurant_id": "rest_green_bowl",
+      "name": "Ginger Lime Kombucha",
+      "category": "Beverages",
+      "description": "Lightly sparkling fermented tea with ginger and fresh lime.",
+      "price": 119.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.221668+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_1",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Classic Smash Burger",
+      "category": "Mains",
+      "description": "Double smashed patties, cheddar, pickles, onion and house sauce.",
+      "price": 249.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299797+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_2",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Spicy Crispy Chicken Burger",
+      "category": "Mains",
+      "description": "Crunchy chicken, jalapeno slaw and chipotle mayo in a toasted bun.",
+      "price": 269.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299806+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_3",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Mushroom Swiss Burger",
+      "category": "Mains",
+      "description": "Grilled mushrooms, Swiss cheese, caramelized onion and pepper sauce.",
+      "price": 289.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299810+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_4",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Loaded Peri Peri Fries",
+      "category": "Sides",
+      "description": "Crisp fries with peri peri seasoning, cheese sauce and spring onion.",
+      "price": 169.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299816+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_5",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Mozzarella Jalapeno Poppers",
+      "category": "Starters",
+      "description": "Golden crumbed peppers filled with mozzarella and herbs.",
+      "price": 159.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299821+00:00"
+    },
+    {
+      "menu_item_id": "item_midnight_burger_6",
+      "restaurant_id": "rest_midnight_burger",
+      "name": "Chocolate Malt Thick Shake",
+      "category": "Beverages",
+      "description": "Cold chocolate malt shake topped with whipped cream and cookie crumble.",
+      "price": 189.0,
+      "is_available": true,
+      "available": true,
+      "created_at": "2026-12-16T06:47:05.299825+00:00"
+    }
+  ],
+  "orders": []
+}

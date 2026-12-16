@@ -1,0 +1,103 @@
+# FoodFlow
+
+FoodFlow is a role-aware online food delivery platform prototype that makes the complete order journey visible to customers, restaurants, and delivery partners. The project combines a React/Vite frontend with a Flask API and a mock-data mode designed for local demos and capstone evaluation.
+
+## What the project demonstrates
+
+- Customer, restaurant, and delivery-partner workspaces
+- Account registration and login with JWT-based sessions
+- Restaurant discovery with search and cuisine/menu filtering
+- Menu browsing, cart management, delivery address capture, and order placement
+- Order status progression from placed through delivered or cancelled
+- A visible status timeline showing each operational handoff
+- Restaurant order acceptance and menu-management flows
+- Delivery-partner pickup claiming and status updates
+- Demo-data reset for repeatable local presentations
+- AWS-oriented production structure for DynamoDB and SNS notifications
+
+## Architecture
+
+```text
+frontend/    React 18 + Vite + Tailwind CSS user interface
+backend/     Flask API, authentication, order workflows, storage adapters
+aws/         AWS provisioning and runtime policy files
+deploy/      systemd and Nginx production configuration
+docs/        architecture, requirements, and deployment runbooks
+tests/       backend and end-to-end test coverage
+```
+
+The frontend calls same-origin `/api/...` routes. In local mock mode, the Flask API serves the demo data without requiring AWS credentials. The production deployment notes describe the AWS-backed path using DynamoDB, SNS, an EC2 instance, Gunicorn, and Nginx.
+
+## Quick start
+
+### Prerequisites
+
+- Node.js 18 or newer
+- Python 3.11 or newer
+- npm (the checked-in `frontend/package-lock.json` can be used for reproducible installs)
+
+### Start the local demo on Windows
+
+Run:
+
+```bat
+start_foodflow.bat
+```
+
+This starts the Flask API in mock mode, starts the Vite development server on port 3000, and opens the frontend in a browser.
+
+### Start manually
+
+From the repository root:
+
+```powershell
+# Terminal 1: API
+$env:PYTHONPATH = "$PWD;$PWD\backend"
+$env:USE_MOCK_DB = "True"
+.\venv\Scripts\python.exe .\backend\app.py
+
+# Terminal 2: frontend
+npm --prefix frontend install
+npm --prefix frontend run dev
+```
+
+Open <http://localhost:3000>.
+
+## Useful commands
+
+```bash
+npm --prefix frontend run build
+npm --prefix frontend run lint
+pytest
+```
+
+The frontend build output is written to `frontend/dist/`. Generated dependencies, local environments, build output, caches, and `.env` files are excluded through `.gitignore`.
+
+## Demo notes
+
+Mock mode is intended for a safe, repeatable demonstration and does not need AWS access keys. Create accounts using the role selector on the sign-up screen. The sidebar includes **Reset demo data** so the workflow can be replayed from a clean state.
+
+For a real deployment, copy the relevant example environment files and use a strong `JWT_SECRET`. Never commit credentials or production `.env` files. The backend supports AWS-backed storage and SNS notification configuration; see [`docs/FoodFlow production deployment.md`](docs/FoodFlow%20production%20deployment.md) for the full EC2 runbook.
+
+## Deploying the frontend to Vercel
+
+The recommended Vercel project root is `frontend`:
+
+- **Framework preset:** Vite
+- **Root directory:** `frontend`
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+- **Install command:** `npm install`
+
+The deployed frontend expects the API to be reachable from the same origin under `/api`. If the API is hosted separately, update `frontend/src/api.js` to use the public API base URL or add the appropriate Vercel rewrite/proxy configuration before production use. Vercel deployment does not replace the Flask runtime or provision AWS resources.
+
+## Repository documentation
+
+- [`docs/FoodFlow Architecture.md`](docs/FoodFlow%20Architecture.md) — system structure and design decisions
+- [`docs/FoodFlow Requirements.md`](docs/FoodFlow%20Requirements.md) — product requirements
+- [`docs/FoodFlow capstone overview.md`](docs/FoodFlow%20capstone%20overview.md) — project context and scope
+- [`docs/FoodFlow production deployment.md`](docs/FoodFlow%20production%20deployment.md) — AWS/EC2 production runbook
+
+## License
+
+This repository is a project prototype and does not currently declare a software license.

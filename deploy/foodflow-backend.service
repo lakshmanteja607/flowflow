@@ -1,0 +1,26 @@
+[Unit]
+Description=FoodFlow Flask API (Gunicorn)
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=www-data
+WorkingDirectory=/opt/foodflow
+EnvironmentFile=/opt/foodflow/backend/.env
+Environment=USE_MOCK_DB=False
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/foodflow/.venv/bin/gunicorn --workers 2 --threads 4 --timeout 60 --bind 127.0.0.1:5000 backend.wsgi:app
+Restart=always
+RestartSec=5
+KillSignal=SIGQUIT
+TimeoutStopSec=30
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/foodflow
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": ["backend", "aws", "tests"],
+  "typeCheckingMode": "basic"
+}
