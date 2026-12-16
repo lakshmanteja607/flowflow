@@ -3,8 +3,12 @@ from __future__ import annotations
 
 from flask import Blueprint, g, jsonify, request
 
-from backend.security import jwt_required
-from backend.storage import Repository, new_id, utc_now
+try:
+    from backend.security import jwt_required
+    from backend.storage import Repository, new_id, utc_now
+except ModuleNotFoundError:
+    from security import jwt_required
+    from storage import Repository, new_id, utc_now
 
 STATUSES = {"PLACED", "ACCEPTED", "PREPARING", "OUT_FOR_DELIVERY", "DELIVERED", "CANCELLED"}
 TRANSITIONS = {

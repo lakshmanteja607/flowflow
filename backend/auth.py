@@ -2,8 +2,12 @@ from __future__ import annotations
 
 from flask import Blueprint, g, jsonify, request
 
-from backend.security import ROLES, create_access_token, hash_password, jwt_required, verify_password
-from backend.storage import Repository, new_id, utc_now
+try:
+    from backend.security import ROLES, create_access_token, hash_password, jwt_required, verify_password
+    from backend.storage import Repository, new_id, utc_now
+except ModuleNotFoundError:
+    from security import ROLES, create_access_token, hash_password, jwt_required, verify_password
+    from storage import Repository, new_id, utc_now
 
 
 def public_user(user: dict) -> dict:

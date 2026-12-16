@@ -5,12 +5,20 @@ from typing import Any
 
 from flask import Flask, jsonify
 
-from backend.config import Config
-from backend.notifications import build_publisher
-from backend.auth import create_auth_blueprint
-from backend.orders import create_orders_blueprint
-from backend.restaurants import create_restaurants_blueprint
-from backend.storage import build_repository
+try:
+    from backend.config import Config
+    from backend.notifications import build_publisher
+    from backend.auth import create_auth_blueprint
+    from backend.orders import create_orders_blueprint
+    from backend.restaurants import create_restaurants_blueprint
+    from backend.storage import build_repository
+except ModuleNotFoundError:
+    from config import Config
+    from notifications import build_publisher
+    from auth import create_auth_blueprint
+    from orders import create_orders_blueprint
+    from restaurants import create_restaurants_blueprint
+    from storage import build_repository
 
 
 def create_app(test_config: dict[str, Any] | None = None) -> Flask:

@@ -2,8 +2,12 @@ from __future__ import annotations
 
 from flask import Blueprint, jsonify, request, g
 
-from backend.security import jwt_required
-from backend.storage import Repository, new_id, utc_now
+try:
+    from backend.security import jwt_required
+    from backend.storage import Repository, new_id, utc_now
+except ModuleNotFoundError:
+    from security import jwt_required
+    from storage import Repository, new_id, utc_now
 
 
 def _owns_restaurant(repo: Repository, restaurant_id: str, user_id: str) -> dict | None:
