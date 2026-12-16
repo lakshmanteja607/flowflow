@@ -71,7 +71,19 @@ npm --prefix frontend run lint
 pytest
 ```
 
-The frontend build output is written to `frontend/dist/`. Generated dependencies, local environments, build output, caches, and `.env` files are excluded through `.gitignore`.
+The frontend build output is written to `frontend/dist/`. Backend tests use an isolated in-memory mock repository, while the local demo can persist its state in `backend/local_data.json`. Generated dependencies, local environments, build output, caches, and `.env` files are excluded through `.gitignore`.
+
+### Test and build checklist
+
+Run the following from the repository root before opening a pull request:
+
+```powershell
+pytest
+npm --prefix frontend run lint
+npm --prefix frontend run build
+```
+
+The backend test suite covers registration, role authorization, order lifecycle transitions, delivery dispatch, and event publication. The frontend checks enforce the ESLint configuration and verify that the production bundle can be generated.
 
 ## Demo notes
 

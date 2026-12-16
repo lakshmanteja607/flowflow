@@ -96,7 +96,7 @@ class Repository(ABC):
 
 
 class MockRepository(Repository):
-    def __init__(self, seed_demo_data: bool = False):
+    def __init__(self, seed_demo_data: bool = False, persist_existing: bool = True):
         self._lock = threading.RLock()
         self._persist_enabled = False
         self._data_path = LOCAL_DATA_PATH
@@ -104,7 +104,7 @@ class MockRepository(Repository):
         self.restaurants: dict[str, dict] = {}
         self.menu_items: dict[str, dict] = {}
         self.orders: dict[str, dict] = {}
-        if self._data_path.exists():
+        if persist_existing and self._data_path.exists():
             self._load()
             self._persist_enabled = True
         elif seed_demo_data:
@@ -543,5 +543,8 @@ class DynamoRepository(Repository):
 
 def build_repository(config: dict) -> Repository:
     if config.get("USE_MOCK_DB", True):
-        return MockRepository(seed_demo_data=config.get("SEED_DEMO_DATA", False))
+        return MockRepository(
+            seed_demo_data=config.get("SEED_DEMO_DATA", False),
+            persist_existing=not config.get("TESTING", False),
+        )
     return DynamoRepository(config)
