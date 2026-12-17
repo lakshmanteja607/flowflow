@@ -13,7 +13,9 @@ async function request(path, options = {}) {
   const response = await fetch(`${API_BASE_URL}${path}`, { ...options, headers })
   const payload = await response.json().catch(() => ({}))
   if (!response.ok) {
-    const error = new Error(payload.error || 'Something went wrong')
+    const diagnostic = payload.detail ? `: ${payload.detail}` : ''
+    const code = payload.code ? ` [${payload.code}]` : ''
+    const error = new Error(`${payload.error || 'Something went wrong'}${code}${diagnostic}`)
     error.status = response.status
     error.payload = payload
     throw error

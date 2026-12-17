@@ -103,6 +103,26 @@ The recommended Vercel project root is `frontend`:
 
 The deployed frontend expects the API to be reachable from the same origin under `/api`. If the API is hosted separately, update `frontend/src/api.js` to use the public API base URL or add the appropriate Vercel rewrite/proxy configuration before production use. Vercel deployment does not replace the Flask runtime or provision AWS resources.
 
+### Vercel account storage
+
+Vercel mock mode reads the bundled `backend/local_data.json` demo data but never writes to the serverless filesystem. New mock-mode accounts are held only in the warm function instance, so mock mode is suitable for a demo but is not durable or guaranteed to work across devices or cold starts. The API returns a diagnostic `code` and `detail` for unexpected errors and logs the exception server-side.
+
+For cross-device registration and sign-in, configure the existing DynamoDB adapter in Vercel and set these backend environment variables for Production:
+
+```text
+USE_MOCK_DB=False
+JWT_SECRET=<long-random-secret>
+AWS_REGION=ap-south-1
+AWS_ACCESS_KEY_ID=<aws-access-key>
+AWS_SECRET_ACCESS_KEY=<aws-secret-key>
+USERS_TABLE=foodflow_users
+RESTAURANTS_TABLE=foodflow_restaurants
+MENU_ITEMS_TABLE=foodflow_menu_items
+ORDERS_TABLE=foodflow_orders
+```
+
+The four DynamoDB tables must exist with the key fields used by the backend. `SNS_TOPIC_ARN` is optional for notifications. Do not place these values in GitHub; add them in **Vercel → Project Settings → Environment Variables**, then redeploy both services.
+
 ## Repository documentation
 
 - [`docs/FoodFlow Architecture.md`](docs/FoodFlow%20Architecture.md) — system structure and design decisions

@@ -69,8 +69,21 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
             publisher.events.clear()
         return jsonify({"status": "reset", "counts": counts})
 
-    app.register_error_handler(404, lambda _error: (jsonify({"error": "Route not found"}), 404))
-    app.register_error_handler(500, lambda _error: (jsonify({"error": "Internal server error"}), 500))
+    app.register_error_handler(404, lambda _error: (jsonify({"error": "Route not found", "code": "ROUTE_NOT_FOUND"}), 404))
+
+    @app.errorhandler(Exception)
+    def handle_unexpected_error(error):
+        # Keep the deployment diagnosable while the API is in mock mode. This
+        # includes the exception type and message, but never a traceback or
+        # password/token values.
+        app.logger.exception("FoodFlow API error: %s", error)
+        return jsonify(
+            {
+                "error": "Internal server error",
+                "code": "INTERNAL_SERVER_ERROR",
+                "detail": f"{type(error).__name__}: {error}",
+            }
+        ), 500
 
     app.register_blueprint(create_auth_blueprint(repository))
     app.register_blueprint(create_restaurants_blueprint(repository))
