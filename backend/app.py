@@ -55,6 +55,10 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
     def health():
         return jsonify({"status": "ok", "service": "foodflow-api", "mode": "mock" if app.config["USE_MOCK_DB"] else "aws"})
 
+    @app.get("/api/health")
+    def api_health():
+        return health()
+
     @app.post("/api/reset-demo")
     def reset_demo():
         resetter = getattr(repository, "reset_demo_data", None)

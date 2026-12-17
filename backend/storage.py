@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import threading
 import uuid
+import os
 from abc import ABC, abstractmethod
 from datetime import datetime, timezone
 from decimal import Decimal
@@ -104,12 +105,16 @@ class MockRepository(Repository):
         self.restaurants: dict[str, dict] = {}
         self.menu_items: dict[str, dict] = {}
         self.orders: dict[str, dict] = {}
+        # Vercel/Lambda function filesystems are read-only. Load bundled demo
+        # data there, but keep new records in memory for the warm function.
+        is_serverless = bool(os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME"))
+        can_persist = persist_existing and not is_serverless
         if persist_existing and self._data_path.exists():
             self._load()
-            self._persist_enabled = True
+            self._persist_enabled = can_persist
         elif seed_demo_data:
             self._seed_demo_data()
-            self._persist_enabled = True
+            self._persist_enabled = can_persist
             self._persist()
 
     def _load(self) -> None:
